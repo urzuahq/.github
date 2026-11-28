@@ -1,0 +1,15 @@
+schema_version: 1
+
+# The profile page and its images are content anyone can read back on the
+# organisation page, so they need no person. Everything else here is inherited
+# by every repository in the organisation, or decides who merges.
+risk:
+  classes:
+    - { name: routine, approvals: 0 }
+    - { name: guarded, approvals: 1, author_counts: true }
+  default: guarded
+  protected:
+    - ".github/**"
+    - ".garita/**"
+  match:
+    - { paths: ["profile/README.md", "profile/assets/**"], class: routine }
