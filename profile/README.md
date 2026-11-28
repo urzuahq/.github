@@ -44,8 +44,10 @@ Today urzua checks that the evidence a record names exists and is linked. It doe
 Paste this into your coding agent:
 
 ```text
-Read https://github.com/urzuahq/urzua/blob/main/docs/reference/install.md and https://github.com/urzuahq/urzua/blob/main/docs/reference/adopt.md, then set this repository up on urzua.
+Read https://urzuahq.github.io/start/start.md and follow it to set this repository up on urzua.
 ```
+
+The prompt is readable at [urzuahq.github.io/start](https://urzuahq.github.io/start/). It asks you a few questions first and finishes with a pull request.
 
 Or install urzua yourself:
 
