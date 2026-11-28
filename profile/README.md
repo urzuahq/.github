@@ -9,6 +9,8 @@
 
 Agents now write the code, the decisions behind it, and the message saying it is finished. Each of those is a claim, and nothing makes a claim true. People cannot read everything agents produce, so trust has to come from checks a machine can run. How far agent work scales depends on how fast it can be verified.
 
+The site is [urzuahq.github.io](https://urzuahq.github.io/). Start with the essay, [Before System 1 and System 2, there is System 0](https://urzuahq.github.io/blog/system-0/).
+
 ## Records and checks
 
 People decide in records. A record says what was decided, who accepted it and what counts as evidence. Checks then hold the code to it.
