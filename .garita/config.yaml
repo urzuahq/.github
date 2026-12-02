@@ -1,12 +1,16 @@
 schema_version: 1
 
-# The profile page and its images are content anyone can read back on the
-# organisation page, so they need no person. Everything else here is inherited
-# by every repository in the organisation, or decides who merges.
+# Decision 1064: a change merges on its own once its checks, garita and an
+# independent review pass, unless it touches a protected path. A protected path
+# gets the highest class, which needs the maintainer. The profile page and its
+# images are content anyone can read back on the organisation page. .github/ is
+# inherited by every repository in the organisation, and .garita/ and .orch/
+# decide who merges, so they are protected.
 risk:
   classes:
     - { name: routine, approvals: 0 }
-    - { name: guarded, approvals: 1, author_counts: true }
+    - { name: guarded, approvals: 0 }
+    - { name: protected, approvals: 1, author_counts: true }
   default: guarded
   protected:
     - ".github/**"
