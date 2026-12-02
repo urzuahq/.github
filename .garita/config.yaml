@@ -11,5 +11,6 @@ risk:
   protected:
     - ".github/**"
     - ".garita/**"
+    - ".orch/**"
   match:
     - { paths: ["profile/README.md", "profile/assets/**"], class: routine }
