@@ -1,0 +1,6 @@
+# Mirrors the protected list in .garita/config.yaml (sized by RFC-56): the
+# maintainer reviews a change to these paths.
+/.github/ @beauwilliams
+/.garita/ @beauwilliams
+/.orch/   @beauwilliams
+/.podio/  @beauwilliams
