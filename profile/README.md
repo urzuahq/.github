@@ -57,7 +57,7 @@ curl -fsSL --proto '=https' --tlsv1.2 -o urzua-install.sh "https://raw.githubuse
 
 | Project | What it is | State |
 |---|---|---|
-| [podio](https://github.com/urzuahq/podio) | Agents do the work. A person decides, on one page, with a receipt for every check. | |
+| [podio](https://github.com/urzuahq/podio) | Agents do the work. A person decides, on one page, with a receipt for every check. | In development, no release yet |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/garita/mark-dark.svg"><img alt="" src="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/garita/mark-light.svg" height="21"></picture> [garita](https://github.com/urzuahq/garita) | Risk-based policy control layer for agent-authored change. | `v0.5.0` |
 | <img alt="" src="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/mark.svg" height="14"> [urzua](https://github.com/urzuahq/urzua) | Decision records plus a policy gate, for any record type. Agent PRs fail CI when the decision or evidence they need is missing. It checks that evidence exists and is linked, not that the work is right. | `v0.4.20`, before 1.0 |
 | [decision-agent-kit](https://github.com/urzuahq/decision-agent-kit) | Lets a coding agent's harness ask a decision model about the session, starting with whether a turn is really done. | Works in Claude Code and Codex with SubQ Snap, in shadow mode by default. No release yet |
