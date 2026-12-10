@@ -7,7 +7,7 @@
 
 **Agent changes, held to decisions your team wrote down.**
 
-Agents open more pull requests than people can read. urzuahq decides how much review each change needs, so routine changes merge on green checks and risky ones go to people, and holds every change to the decisions your team wrote down.
+Agents open more pull requests than people can read. urzuahq decides how much review each change needs, so routine changes can merge on green checks while risky ones go to people, and holds every change to the decisions your team wrote down.
 
 **Our mission is to make agent work something you can rely on without reading all of it.**
 
