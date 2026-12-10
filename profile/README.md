@@ -34,7 +34,7 @@ The site is [urzuahq.github.io](https://urzuahq.github.io/). For the idea behind
 
 ## The ladder
 
-System 0 is the rules every change must pass; System 1 is a fast risk check built on them; System 2 is a person or a deep review, for the changes that need one. The essay, [Before System 1 and System 2, there is System 0](https://urzuahq.github.io/blog/system-0/), explains why they come in that order.
+System 0 is the rules every change must pass; System 1 is a fast risk check built on them; System 2 is a person or a deep review, for the changes that need one. System 1 is what Anthropic calls a [classifier](https://code.claude.com/docs/en/approvals): a model that answers one question about a change, such as how risky it is. The essay, [Before System 1 and System 2, there is System 0](https://urzuahq.github.io/blog/system-0/), explains why they come in that order.
 
 ## Start
 
