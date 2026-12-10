@@ -34,7 +34,7 @@ The site is [urzuahq.github.io](https://urzuahq.github.io/). For the idea behind
 
 ## The ladder
 
-System 0 is the rules every change must pass; System 1 is a fast risk check built on them; System 2 is a person or a deep review, for the changes that need one. The essay, [Before System 1 and System 2, there is System 0](https://urzuahq.github.io/blog/system-0/), explains why they come in that order.
+System 0 is the rules every change must pass; System 1 is a fast risk check built on them; System 2 is a person or a deep review, for the changes that need one. System 1 is what Anthropic calls a [classifier](https://code.claude.com/docs/en/approvals): a model that answers one question about a change, such as how risky it is. The essay, [Before System 1 and System 2, there is System 0](https://urzuahq.github.io/blog/system-0/), explains why they come in that order.
 
 ## Start
 
@@ -57,11 +57,11 @@ curl -fsSL --proto '=https' --tlsv1.2 -o urzua-install.sh "https://raw.githubuse
 
 | Project | What it is | State |
 |---|---|---|
-| [podio](https://github.com/urzuahq/podio) | Agents do the work. A person decides, on one page, with a receipt for every check. | In development, no release yet |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/podio/mark-dark.svg"><img alt="" src="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/podio/mark-light.svg" height="21"></picture> [podio](https://github.com/urzuahq/podio) | Agents do the work. A person decides, on one page, with a receipt for every check. | In development, no release yet |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/garita/mark-dark.svg"><img alt="" src="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/garita/mark-light.svg" height="21"></picture> [garita](https://github.com/urzuahq/garita) | Risk-based policy control layer for agent-authored change. | `v0.5.0` |
 | <img alt="" src="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/mark.svg" height="14"> [urzua](https://github.com/urzuahq/urzua) | Decision records plus a policy gate, for any record type. Agent PRs fail CI when the decision or evidence they need is missing. It checks that evidence exists and is linked, not that the work is right. | `v0.4.20`, before 1.0 |
-| [decision-agent-kit](https://github.com/urzuahq/decision-agent-kit) | Lets a coding agent's harness ask a decision model about the session, starting with whether a turn is really done. | Works in Claude Code and Codex with SubQ Snap, in shadow mode by default. No release yet |
-| [agent-cli-kit](https://github.com/urzuahq/agent-cli-kit) | The output contract for the urzuahq tools: JSON Schemas for what a command prints and returns, so an agent or garita can read any tool without a parser for each. | Tagged `v1.0.0`; the receipt schema is still a draft |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/decision-agent-kit/mark-dark.svg"><img alt="" src="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/decision-agent-kit/mark-light.svg" height="21"></picture> [decision-agent-kit](https://github.com/urzuahq/decision-agent-kit) | Lets a coding agent's harness ask a decision model about the session, starting with whether a turn is really done. | Works in Claude Code and Codex with SubQ Snap, in shadow mode by default. No release yet |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/agent-cli-kit/mark-dark.svg"><img alt="" src="https://raw.githubusercontent.com/urzuahq/.github/main/profile/assets/agent-cli-kit/mark-light.svg" height="21"></picture> [agent-cli-kit](https://github.com/urzuahq/agent-cli-kit) | The output contract for the urzuahq tools: JSON Schemas for what a command prints and returns, so an agent or garita can read any tool without a parser for each. | Tagged `v1.0.0`; the receipt schema is still a draft |
 
 ## What we hold to
 
